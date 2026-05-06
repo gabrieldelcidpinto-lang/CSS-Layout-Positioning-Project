@@ -1,0 +1,54 @@
+body{
+    font: Arial, sans-serif;
+    margin: 0;
+    max-width: fit-content;
+    padding: 5px;
+}
+
+.page{
+    font: Arial, sans-serif;
+    margin: 0;
+    max-width: fit-content;
+    padding: 5px;
+}
+
+.filler{
+    min-height: 700px;
+}
+
+/* Sticky Header*/
+
+.sticky-header{
+    position: sticky;
+    top: 0;
+    background-color: red;
+    border: 2px solid black;
+}
+
+/*Relative positioning parent*/
+
+.relative-parent{
+    position: relative;
+}
+
+/*Place the badge wiht absolute postioning*/
+
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+
+/*Create a fixed floating button*/
+
+.chat-fab{
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(5, 1, 2, 0.9);
+}
+

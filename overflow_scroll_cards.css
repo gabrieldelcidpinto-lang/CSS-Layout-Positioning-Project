@@ -1,0 +1,58 @@
+/*Step 1*/
+body{
+    font: Arial, sans-serif;
+    margin: 0;
+    max-width: fit-content;
+    padding: 3px;
+}
+
+.page{
+    font: Arial, sans-serif;
+    margin: 0;
+    max-width: fit-content;
+    padding: 3px;
+}
+
+.row{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+ /*Step 2*/
+.box{
+    height: 150px;
+    background-color: aquamarine;
+    border: 2px solid red;
+    padding: 5px;
+    border-radius: 10px;
+    height: 180px;
+}
+
+.long-content{
+    white-space: nowrap;
+}
+
+/*Step 3*/
+
+.box--visible{
+    overflow: visible;
+}
+
+/*Step 4*/
+
+.box-hidden{
+    overflow: hidden;
+}
+
+/*Step 5*/
+
+.box--scroll{
+    overflow: scroll;
+}
+
+/*Step 6*/
+
+.box--auto{
+    overflow: auto;
+}

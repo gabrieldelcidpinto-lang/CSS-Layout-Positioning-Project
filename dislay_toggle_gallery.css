@@ -1,0 +1,52 @@
+body{
+    font: Arial, sans-serif;
+    margin: 0;
+}
+
+.page{
+    max-width: fit-content;
+    margin: 0 auto;
+    padding: 2px;
+}
+
+/*Inline behavior (inline pills)*/
+
+.pill--inline{
+    display: inline;
+    padding: 6px 12px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+}
+
+/* Show Block Behavior (block pills)*/
+
+.pill--block{
+    display: block;
+    padding: 6px 12px;
+    background-color: #e5e7eb;
+    border-radius: 999px;
+    margin-top: 2px;
+}
+
+/*Display:none remove fom layout */
+
+.banner{
+    display: none;
+}
+
+/*Mini-Gallery boxes*/
+
+.grid{
+    margin-top: 2px;
+}
+
+.grid {
+    margin-top: 20px;
+}
+
+.grid .card {
+    background-color: azure;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
